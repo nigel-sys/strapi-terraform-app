@@ -67,7 +67,7 @@ Make sure you have the following installed and configured locally:
 
 ---
 
-## 🔒 Security Group
+## Security Group
 
 The Terraform config creates a security group with the following inbound rules:
 
