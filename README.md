@@ -3,8 +3,6 @@
 A simple demo that deploys a **ready-to-use Strapi CMS** on **AWS EC2** using **Terraform**.  
 All Strapi installation and build steps are already baked into a **custom AMI**, so reviewers only need to run Terraform to launch a working Strapi instance.
 
-> **Important:** This repository uses my pre-built AMI. You do **not** need to create an AMI yourself.
-
 ---
 
 ## What this Project Does
@@ -18,7 +16,7 @@ This Terraform configuration:
 - Ensures Strapi auto-starts on boot via **systemd**
 - Outputs the public **Strapi admin URL** for easy access
 
-There is **no need to install Node, Strapi, npm, or build anything** — everything is included in the AMI.
+There is **no need to install Node, Strapi, npm, or build anything** — everything is included in my AMI.
 
 ---
 
@@ -28,7 +26,7 @@ Make sure you have the following installed and configured locally:
 
 - [Terraform](https://www.terraform.io/downloads)
 - [AWS CLI](https://aws.amazon.com/cli/) (optional, for manual checks)
-- An AWS account with permissions to create EC2 instances, security groups, and AMIs (if you plan to change anything)
+- An AWS account with permissions to create EC2 instances, security groups, and AMIs
 - A key-pair in the same AWS region (used to SSH, referenced by `key_name` in `main.tf`)
 
 ---
